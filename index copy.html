@@ -260,40 +260,46 @@
             <div class="flex-grow overflow-y-auto py-8">
                 <nav class="space-y-1">
                     <a href="index.html"
-                        class="flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Home</a>
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Home</a>
                     <a href="#about"
-                        class="flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">About
-                        Our Firm</a>
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">About
+                        Us</a>
                     <a href="#services"
-                        class="flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Our
-                        Services</a>
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Services</a>
 
                     <div class="px-10 py-8 border-t border-gray-50 mt-4">
                         <span
-                            class="text-[11px] font-bold text-gray-400 uppercase tracking-[0.2em] block mb-6">Expertise
-                            & Resources</span>
+                            class="text-[11px] font-bold text-gray-400 uppercase tracking-[0.2em] block mb-6">Resources</span>
                         <div class="space-y-4">
                             <a href="#gallery"
-                                class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Our
-                                Portfolio</a>
+                                class="mobile-nav-link block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Our
+                                Gallery</a>
                             <a href="#team"
-                                class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Leadership
+                                class="mobile-nav-link block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Executive
                                 Team</a>
                             <a href="#testimonials"
-                                class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Client
-                                Success Stories</a>
+                                class="mobile-nav-link block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Client
+                                Testimonials</a>
+                            <a href="#documents"
+                                class="mobile-nav-link block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Documents</a>
                         </div>
-                        <a href="#events"
-                            class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Professional
-                            Updates</a>
-                        <a href="#careers"
-                            class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Careers</a>
+
+
                     </div>
+
+                    <a href="#events"
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">News
+                        & Updates</a>
+                    <a href="#careers"
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Careers</a>
+                    <a href="#links"
+                        class="mobile-nav-link flex items-center px-10 py-4 text-[15px] font-semibold text-[#1e3a8a] hover:bg-gray-50 hover:text-[#2563EB] transition-all">Links</a>
+
                 </nav>
 
                 <div class="px-10 mt-8 mb-10">
-                    <a href="#contact" class="btn-executive w-full flex justify-center py-4">
-                        Get In Touch
+                    <a href="#contact" class="mobile-nav-link btn-executive w-full flex justify-center py-4">
+                        Contact Us
                     </a>
                 </div>
             </div>
@@ -3237,6 +3243,16 @@
             if (e.key === 'Escape' && !mobileMenu.classList.contains('translate-x-full')) {
                 toggleMenu();
             }
+        });
+
+        // Close menu when clicking any mobile nav link
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('translate-x-full')) {
+                    toggleMenu();
+                }
+            });
         });
     </script>
 </body>
