@@ -179,9 +179,10 @@
                 <div class="flex flex-col border-l-2 border-[#1e3a8a] pl-5">
                     <span class="font-heading font-bold text-xl leading-tight text-[#1e3a8a] tracking-tight">Pratik
                         Doshi & Associates</span>
-                    <span
-                        class="font-heading font-medium text-[11px] uppercase tracking-[0.2em] text-[#3B82F6]">Chartered
-                        Accountant</span>
+                    <span class="font-heading font-medium text-[12px] tracking-[0.2em] text-green-600">
+                        Chartered Accountants
+                    </span>
+
                 </div>
             </a>
 
@@ -190,6 +191,7 @@
                 <a href="index.html" class="nav-link-premium">Home</a>
                 <a href="#about" class="nav-link-premium">About Us</a>
                 <a href="#services" class="nav-link-premium">Services</a>
+
 
                 <!-- Premium Dropdown -->
                 <div class="relative group">
@@ -210,14 +212,18 @@
                             <a href="#testimonials"
                                 class="block px-7 py-3.5 text-[13px] font-medium text-gray-700 hover:bg-gray-50 hover:text-[#2563EB] border-b border-gray-50 transition-colors">Client
                                 Testimonials</a>
-                            <a href="#events"
+                            <!-- <a href="#events"
                                 class="block px-7 py-3.5 text-[13px] font-medium text-gray-700 hover:bg-gray-50 hover:text-[#2563EB] border-b border-gray-50 transition-colors">News
                                 & Updates</a>
                             <a href="#careers"
-                                class="block px-7 py-3.5 text-[13px] font-medium text-gray-700 hover:bg-gray-50 hover:text-[#2563EB]">Careers</a>
+                                class="block px-7 py-3.5 text-[13px] font-medium text-gray-700 hover:bg-gray-50 hover:text-[#2563EB]">Careers</a> -->
                         </div>
                     </div>
                 </div>
+
+                <a href="#events" class="nav-link-premium">News & Updates</a>
+                <a href="#careers" class="nav-link-premium">Careers</a>
+                <a href="#links" class="nav-link-premium">Links</a>
 
                 <a href="#contact" class="btn-executive">
                     Contact Us
@@ -274,12 +280,12 @@
                             <a href="#testimonials"
                                 class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Client
                                 Success Stories</a>
-                            <a href="#events"
-                                class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Professional
-                                Updates</a>
-                            <a href="#careers"
-                                class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Careers</a>
                         </div>
+                        <a href="#events"
+                            class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Professional
+                            Updates</a>
+                        <a href="#careers"
+                            class="block text-[14px] font-medium text-gray-600 hover:text-[#2563EB] transition-colors">Careers</a>
                     </div>
                 </nav>
 
@@ -294,6 +300,8 @@
 
     <!-- Content Area -->
     <main class="flex-grow">
+
+
         <!-- Hero Section -->
         <section id="home">
             <!-- Hero Slider Section -->
@@ -795,6 +803,7 @@
             </div>
         </section>
 
+
         <!-- Services Section -->
         <section id="services" class="bg-white py-16 lg:py-24">
             <div class="container mx-auto px-6 lg:px-12">
@@ -942,6 +951,7 @@
                 </div>
             </div>
         </section>
+
 
         <!-- Why Choose Us -->
         <section id="why-choose-us" class="bg-slate-50 py-16 lg:py-24">
@@ -1115,8 +1125,20 @@
             </div>
         </section>
 
+
+
         <!-- Banner section -->
-        <section class="relative bg-[#1e3a8a] py-16 lg:py-24">
+        <section class="relative py-16 lg:py-24 overflow-hidden">
+
+            <!-- Gradient Background (ADDED) -->
+            <div class="absolute inset-0 bg-gradient-to-r from-[#1e3a8a]/90 via-[#1e3a8a]/70 to-transparent"></div>
+
+            <!-- Optional subtle pattern (kept but softened) -->
+            <div class="absolute inset-0 opacity-10">
+                <div class="w-full h-full bg-[radial-gradient(circle_at_top,_#3b82f6_0%,_transparent_60%)]"></div>
+            </div>
+
+            <!-- Content -->
             <div class="container mx-auto px-6 lg:px-12 relative z-10">
 
                 <div class="max-w-4xl mx-auto text-center text-white">
@@ -1141,15 +1163,14 @@
 
                     <!-- Buttons -->
                     <div class="flex flex-wrap justify-center gap-5">
-                        <a href="#contact"
+                        <a href="#"
                             class="px-8 py-4 bg-white text-[#1e3a8a] font-semibold uppercase tracking-widest text-sm
-                                                                                                                                           border border-white hover:bg-transparent hover:text-white transition-colors duration-300">
+                                           border border-white hover:bg-transparent hover:text-white transition-colors duration-300">
                             Contact Us
                         </a>
 
-                        <a href="#services"
-                            class="px-8 py-4 border border-white/50 text-white font-semibold uppercase tracking-widest text-sm
-                                                                                                                                           hover:bg-white hover:text-[#1e3a8a] transition-colors duration-300">
+                        <a href="#" class="px-8 py-4 border border-white/50 text-white font-semibold uppercase tracking-widest text-sm
+                                           hover:bg-white hover:text-[#1e3a8a] transition-colors duration-300">
                             Our Services
                         </a>
                     </div>
@@ -1157,11 +1178,9 @@
                 </div>
             </div>
 
-            <!-- Subtle Background Pattern (Optional but Professional) -->
-            <div class="absolute inset-0 opacity-10">
-                <div class="w-full h-full bg-[radial-gradient(circle_at_top,_#3b82f6_0%,_transparent_60%)]"></div>
-            </div>
         </section>
+
+
 
         <!-- Team Section -->
         <section id="team" class="bg-white py-16 lg:py-24">
@@ -1273,6 +1292,8 @@
                 </div>
             </div>
         </section>
+
+
 
         <!-- Testimonial Section -->
         <section id="testimonials" class="bg-slate-50 py-16 lg:py-24 overflow-hidden relative">
@@ -1623,6 +1644,8 @@
             </script>
         </section>
 
+
+
         <!-- Event Section -->
         <section id="events" class="bg-slate-50 py-16 lg:py-24">
             <div class="container mx-auto px-6 lg:px-12">
@@ -1736,6 +1759,8 @@
                 </div>
             </div>
         </section>
+
+
 
         <!-- Gallery Section -->
         <section id="gallery" class="bg-white py-16 lg:py-24">
@@ -1879,6 +1904,8 @@
             </style>
         </section>
 
+
+
         <!-- Blog Section -->
         <section id="blogs" class="bg-white py-16 lg:py-24">
             <div class="container mx-auto px-6 lg:px-12">
@@ -1980,6 +2007,8 @@
                 </div>
             </div>
         </section>
+
+
 
         <!-- Careers Section -->
         <section id="careers" class="bg-white py-16 lg:py-24">
@@ -2162,6 +2191,538 @@
             </div>
         </section>
 
+
+
+        <!-- Links Section -->
+        <section id="links" class="bg-white py-16 lg:py-24">
+            <div class="container mx-auto px-6 lg:px-12">
+
+                <!-- Section Heading -->
+                <div class="max-w-4xl mb-14">
+                    <span class="text-xs font-semibold uppercase tracking-[0.3em] text-blue-600">
+                        Information Center
+                    </span>
+
+                    <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-4">
+                        Important <span class="text-blue-600">External Links</span>
+                    </h2>
+
+                    <p class="text-lg text-gray-600 mt-6">
+                        Access key government portals, financial institutions, and regulatory bodies
+                        essential for taxation, compliance, and business operations.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+
+                    <!-- Left Column (2 Categories) -->
+                    <div class="space-y-12">
+
+                        <!-- Category: Government Websites -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                                <i class="fa fa-university text-2xl text-blue-600"></i>
+                                <h3 class="text-xl font-bold text-slate-800">Government Websites</h3>
+                            </div>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://www.rbi.org.in/home.aspx" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            RBI
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.rbi.org.in/home.aspx" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Mahavat
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://incometaxindia.gov.in/Pages/default.aspx" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Income Tax Dept
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.incometax.gov.in/iec/foportal" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            e-Filing Income Tax
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.mca.gov.in/content/mca/global/en/home.html" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Ministry of Corp. Affairs
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://itatonline.org/archives/main/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            ITAT Online
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.cbic.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            CBIC
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.gst.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            GST
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.dgft.gov.in/CP/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            DGFT
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://maharerait.mahaonline.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Maharera
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://rof.mahaonline.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Reg. of Firm (ROF)
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://msme.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            MSME
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://udyamregistration.gov.in" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Udyog Aadhar
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://mahagst.gov.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-blue-200 hover:shadow-md hover:shadow-blue-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-blue-800 transition-colors">
+                                            Mahagst
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Category: CA Governance -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                                <i class="fa fa-balance-scale text-2xl text-indigo-600"></i>
+                                <h3 class="text-xl font-bold text-slate-800">CA Governance</h3>
+                            </div>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://www.icai.org/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-indigo-200 hover:shadow-md hover:shadow-indigo-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-indigo-600 group-hover:border-indigo-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-indigo-800 transition-colors">
+                                            ICAI
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.puneicai.org/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-indigo-200 hover:shadow-md hover:shadow-indigo-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-indigo-600 group-hover:border-indigo-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-indigo-800 transition-colors">
+                                            Pune ICAI
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://udin.icai.org/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-indigo-200 hover:shadow-md hover:shadow-indigo-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-indigo-600 group-hover:border-indigo-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-indigo-800 transition-colors">
+                                            UDIN
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Column (3 Categories) -->
+                    <div class="space-y-12">
+
+                        <!-- Category: Financial Institutions -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                                <i class="fa fa-building text-2xl text-emerald-600"></i>
+                                <h3 class="text-xl font-bold text-slate-800">Financial Institutions</h3>
+                            </div>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://www.hdfcbank.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            HDFC Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.icicibank.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            ICICI Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.onlinesbi.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            State Bank of India
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.iob.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Indian Overseas Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.pnbindia.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Punjab National Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.indusind.com/in/en/personal.html" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            IndusInd Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.bankofindia.co.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Bank of India
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://bankofmaharashtra.in/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Bank of Maharashtra
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://canarabank.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Canara Bank
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.unionbankofindia.co.in/english/home.aspx" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-emerald-200 hover:shadow-md hover:shadow-emerald-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-emerald-600 group-hover:border-emerald-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-emerald-800 transition-colors">
+                                            Union Bank of India
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Category: News -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                                <i class="fa fa-newspaper text-2xl text-amber-600"></i>
+                                <h3 class="text-xl font-bold text-slate-800">News & Updates</h3>
+                            </div>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://timesofindia.indiatimes.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-amber-200 hover:shadow-md hover:shadow-amber-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-amber-600 group-hover:border-amber-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-amber-800 transition-colors">
+                                            Times of India
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://indianexpress.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-amber-200 hover:shadow-md hover:shadow-amber-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-amber-600 group-hover:border-amber-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-amber-800 transition-colors">
+                                            Indian Express
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.hindustantimes.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-amber-200 hover:shadow-md hover:shadow-amber-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-amber-600 group-hover:border-amber-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-amber-800 transition-colors">
+                                            Hindustan Times
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://economictimes.indiatimes.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-amber-200 hover:shadow-md hover:shadow-amber-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-amber-600 group-hover:border-amber-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-amber-800 transition-colors">
+                                            Economic Times
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Category: Finance -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                                <i class="fa fa-chart-line text-2xl text-cyan-600"></i>
+                                <h3 class="text-xl font-bold text-slate-800">Finance</h3>
+                            </div>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://www.bseindia.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-cyan-200 hover:shadow-md hover:shadow-cyan-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-cyan-600 group-hover:border-cyan-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-cyan-800 transition-colors">
+                                            Bombay Stock Exchange (BSE)
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.nseindia.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-cyan-200 hover:shadow-md hover:shadow-cyan-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-cyan-600 group-hover:border-cyan-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-cyan-800 transition-colors">
+                                            National Stock Exchange (NSE)
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.moneycontrol.com/" target="_blank"
+                                        class="group flex items-center p-3 rounded-lg bg-slate-50 border border-transparent hover:bg-white hover:border-cyan-200 hover:shadow-md hover:shadow-cyan-500/10 transition-all duration-300">
+                                        <div
+                                            class="w-8 h-8 flex items-center justify-center rounded-md bg-white border border-slate-200 text-slate-400 group-hover:bg-cyan-600 group-hover:border-cyan-600 group-hover:text-white transition-colors">
+                                            <i class="fa fa-angle-right"></i>
+                                        </div>
+                                        <span
+                                            class="ml-3 text-slate-600 font-medium group-hover:text-cyan-800 transition-colors">
+                                            Moneycontrol
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
         <!-- contact section -->
         <section id="contact" class="bg-white py-16 lg:py-24">
             <div class="container mx-auto px-6 lg:px-12">
@@ -2291,6 +2852,9 @@
                 </div>
             </div>
         </section>
+
+
+
     </main>
 
     <!-- Executive Command Footer -->
